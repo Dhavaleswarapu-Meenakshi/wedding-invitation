@@ -1,0 +1,102 @@
+.venue-section {
+  position: relative;
+  background-color: var(--color-maroon-dark);
+  background-image: radial-gradient(circle at center, rgba(91, 30, 37, 0.75) 0%, rgba(30, 6, 9, 0.97) 100%);
+  color: var(--color-cream);
+  padding: 3.2rem 1.25rem;
+  text-align: center;
+}
+
+.venue-container {
+  max-width: 680px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.venue-card {
+  border: 0.8px stroke rgba(200, 155, 71, 0.45);
+  padding: 2.2rem 1.8rem;
+  background: rgba(45, 11, 15, 0.55);
+  backdrop-filter: blur(8px);
+  position: relative;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+}
+
+.venue-card-border-inner {
+  position: absolute;
+  inset: 6px;
+  border: 1px stroke rgba(200, 155, 71, 0.18);
+  pointer-events: none;
+}
+
+.venue-subtitle {
+  font-family: var(--font-heading);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.35em;
+  color: var(--color-gold);
+  margin-bottom: 0.4rem;
+  text-transform: uppercase;
+}
+
+.venue-name {
+  font-family: var(--font-serif);
+  font-size: clamp(2.8rem, 4.8vw, 3.8rem);
+  font-weight: 500;
+  color: var(--color-cream);
+  margin-bottom: 0.6rem;
+  letter-spacing: 0.02em;
+  line-height: 1.1;
+}
+
+.venue-address {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  color: #D6C4AD;
+  line-height: 1.7;
+  max-width: 480px;
+  margin: 0 auto 1.8rem auto;
+  font-weight: 400;
+}
+
+.venue-map-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.8rem 2rem;
+  border: 1px stroke var(--color-gold);
+  background-color: var(--color-maroon);
+  color: var(--color-gold-light);
+  font-family: var(--font-heading);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: var(--transition-smooth);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.venue-map-btn:hover {
+  background-color: var(--color-gold);
+  color: var(--color-maroon-dark);
+  box-shadow: 0 6px 22px rgba(200, 155, 71, 0.4);
+  transform: translateY(-2px);
+}
+
+.venue-map-btn svg {
+  transition: transform 0.3s ease;
+}
+
+.venue-map-btn:hover svg {
+  transform: scale(1.12);
+}
+
+@media (max-width: 600px) {
+  .venue-card {
+    padding: 1.8rem 1rem;
+  }
+  .venue-address {
+    font-size: 1.05rem;
+  }
+}

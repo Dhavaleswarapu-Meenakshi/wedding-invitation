@@ -1,0 +1,276 @@
+.hero-section {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  overflow: hidden;
+  box-sizing: border-box;
+  background-color: var(--color-cream);
+  background-image: url("../../assets/floral-bg.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  padding: 15px 2rem 0;
+}
+
+.hero-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(248, 244, 236, 0.08);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 5;
+  width: 100%;
+  max-width: 980px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-monogram-wrapper {
+  margin-bottom: 0.15rem;
+}
+
+.hero-monogram {
+  width: 225px;
+  display: block;
+  filter: drop-shadow(0 8px 18px rgba(91, 30, 37, 0.15));
+}
+
+.hero-top-ornament {
+  width: 165px;
+  margin-bottom: 0.15rem;
+}
+
+.hero-blessings-top {
+  margin: 0.15rem 0 0.7rem;
+
+  font-family: var(--font-heading);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+
+  color: #a67d2b;
+}
+
+.hero-families-lead {
+  margin: 0 0 1rem;
+
+  font-family: var(--font-serif);
+  font-size: 2.15rem;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.15;
+
+  color: #651b25;
+}
+
+.hero-invite-line {
+  margin-bottom: 1.6rem;
+
+  font-family: var(--font-heading);
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+
+  color: #6f5d4d;
+}
+
+/* ===========================
+   NAMES
+=========================== */
+
+.hero-names-wrapper {
+  width: 100%;
+  max-width: 980px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-person {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-fullname{
+    margin:0;
+
+    font-family:"Cormorant Garamond", serif;
+
+    font-size:clamp(2.9rem,4vw,4rem);
+
+    font-weight:700;
+
+    line-height:1.08;
+
+    color:#5a1721;
+
+    white-space:nowrap;
+
+    letter-spacing:-0.02em;
+
+    text-shadow:0 2px 8px rgba(91,30,37,.08);
+}
+
+.hero-divider{
+    width:100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:.8rem;
+    margin:.8rem 0;
+}
+
+.divider-line {
+  flex: 1;
+  max-width: 360px;
+  height: 2px;
+
+  background: linear-gradient(
+    to right,
+    transparent,
+    #c89a32,
+    #ddb85f,
+    #c89a32,
+    transparent
+  );
+}
+
+.hero-and{
+    font-family:"Cormorant Garamond",serif;
+    font-size:3rem;
+    font-weight:700;
+    line-height:1;
+    color:#c89a32;
+}
+
+/* ===========================
+   TABLETS
+   iPad Air
+   Surface Pro 7
+=========================== */
+
+@media (min-width:769px) and (max-width:1024px){
+
+.hero-section{
+    min-height:100vh;
+    padding:35px 32px;
+}
+
+.hero-content{
+    max-width:760px;
+}
+
+.hero-monogram{
+    width:170px;
+}
+
+.hero-top-ornament{
+    width:150px;
+}
+
+.hero-blessings-top{
+    font-size:.72rem;
+}
+
+.hero-families-lead{
+    font-size:1.9rem;
+}
+
+.hero-invite-line{
+    font-size:.82rem;
+}
+
+.hero-fullname{
+    font-size:3rem;
+    white-space:normal;
+    line-height:1.15;
+}
+
+.hero-divider{
+    margin:.8rem 0;
+}
+
+.hero-and{
+    font-size:3rem;
+}
+
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media (max-width:768px){
+
+.hero-section{
+    min-height:auto;          /* <-- instead of 100vh */
+    height:auto;
+    padding:24px 18px 24px;
+    align-items:flex-start;
+}
+
+.hero-content{
+    max-width:100%;
+    padding-top:0;
+}
+
+.hero-monogram{
+    width:120px;
+}
+
+.hero-monogram-wrapper{
+    margin-bottom:.25rem;
+}
+
+.hero-top-ornament{
+    width:110px;
+    margin-bottom:.2rem;
+}
+
+.hero-blessings-top{
+    font-size:.58rem;
+    margin:.15rem 0;
+}
+
+.hero-families-lead{
+    font-size:1.25rem;
+    margin:.35rem 0;
+}
+
+.hero-invite-line{
+    font-size:.62rem;
+    margin-bottom:.6rem;
+}
+
+.hero-names-wrapper{
+    transform:none;
+    max-width:100%;
+}
+
+.hero-fullname{
+    font-size:2.3rem;
+    line-height:1.12;
+    white-space:normal;
+}
+
+.hero-divider{
+    margin:.35rem 0;
+}
+
+.hero-and{
+    font-size:2.1rem;
+}
+}

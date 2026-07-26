@@ -1,0 +1,26 @@
+:root {
+  /* Royal Color Palette */
+  --color-cream: #F8F4EC;
+  --color-cream-light: #FAF7F2;
+  --color-cream-card: #F4EFE6;
+  --color-maroon: #5B1E25;
+  --color-maroon-dark: #401217;
+  --color-maroon-deep: #2D0B0F;
+  --color-gold: #C89B47;
+  --color-gold-light: #E5C784;
+  --color-gold-dark: #9A7432;
+  --color-warm-grey: #6A5C5C;
+  --color-text-muted: #8C7C7C;
+
+  /* Typography */
+  --font-heading: 'Cinzel', serif;
+  --font-serif: 'Cormorant Garamond', serif;
+
+  /* Shadows & Highlights */
+  --shadow-paper: 0 10px 30px rgba(91, 30, 37, 0.08), 0 2px 6px rgba(0, 0, 0, 0.04);
+  --shadow-gold: 0 4px 20px rgba(200, 155, 71, 0.2);
+  --shadow-cardstock: 0 20px 50px rgba(45, 11, 15, 0.35);
+
+  /* Transitions */
+  --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}

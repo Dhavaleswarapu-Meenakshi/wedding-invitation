@@ -1,0 +1,182 @@
+.closing-section {
+  position: relative;
+  overflow: hidden;
+
+  background: var(--color-cream);
+  background-image: url("../../assets/floral-bg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  color: var(--color-maroon);
+
+  padding: 2.8rem 1.5rem 3.5rem;
+
+  text-align: center;
+}
+
+/* LEFT FLOWER */
+.closing-section::before{
+  content:"";
+  position:absolute;
+
+  left:-120px;
+  bottom:-70px;
+
+  width:520px;
+  height:520px;
+
+  background:url("../../assets/floral-bg.png")
+      no-repeat left bottom;
+
+  background-size:920px;
+
+  transform:scaleX(-1);
+
+  opacity:.20;
+
+  pointer-events:none;
+
+  z-index:0;
+}
+
+/* RIGHT FLOWER */
+.closing-section::after{
+  content:"";
+  position:absolute;
+
+  right:-120px;
+  bottom:-70px;
+
+  width:520px;
+  height:520px;
+
+  background:url("../../assets/floral-bg.png")
+      no-repeat right bottom;
+
+  background-size:920px;
+
+  opacity:.20;
+
+  pointer-events:none;
+
+  z-index:0;
+}
+
+.closing-container{
+  position:relative;
+  z-index:2;
+
+  max-width:760px;
+
+  margin:auto;
+}
+
+.closing-content{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+.closing-quote{
+
+  margin:.6rem auto 1.6rem;
+
+  max-width:700px;
+
+  font-family:var(--font-serif);
+
+  font-size:clamp(2rem,2.6vw,2.5rem);
+
+  font-style:italic;
+
+  line-height:1.45;
+
+  color:#6a1f29;
+}
+
+.closing-regards-title{
+
+  margin-bottom:.9rem;
+
+  font-family:var(--font-heading);
+
+  font-size:.84rem;
+
+  font-weight:600;
+
+  letter-spacing:.35em;
+
+  text-transform:uppercase;
+
+  color:#b1832d;
+}
+
+.closing-families{
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  gap:1.8rem;
+
+  margin-bottom:1.8rem;
+
+  font-family:"Cormorant Garamond",serif;
+
+  font-size:clamp(2rem,2.7vw,2.5rem);
+
+  font-weight:600;
+
+  color:#5b1e25;
+}
+
+.closing-star{
+
+  color:#c89a32;
+
+  font-size:1.2rem;
+}
+
+.closing-flourish-bottom{
+
+  width:170px;
+
+  margin-top:.5rem;
+
+  opacity:.95;
+}
+
+@media (max-width:768px){
+
+.closing-section{
+
+    padding:2.5rem 1.2rem 3rem;
+}
+
+.closing-quote{
+
+    font-size:1.55rem;
+}
+
+.closing-families{
+
+    flex-direction:column;
+
+    gap:.4rem;
+
+    font-size:1.7rem;
+}
+
+.closing-section::before,
+.closing-section::after{
+
+    width:340px;
+    height:340px;
+
+    opacity:.15;
+}
+
+}
